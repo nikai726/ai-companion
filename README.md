@@ -16,11 +16,4 @@ python -m streamlit run "ai智能伴侣.py"
 
 ## 本地推理评测
 
-评测脚本用固定题集比较模型在首个可见文本延迟、总耗时、生成速度等指标上的表现。示例：
-
-```powershell
-ollama pull qwen2.5:3b
-python run_local_experiment.py --models deepseek-r1:1.5b qwen2.5:3b --repeats 3 --warmups 1
-```
-
-实验设置和结果字段见[本地模型推理实验说明](本地模型推理实验说明.md)。脚本把结果写入本机的 `experiment_results/` 目录。
+[评测说明、运行命令和结果格式](benchmarks/README.md)集中放在 `benchmarks/` 目录。正常聊天无需运行评测。
