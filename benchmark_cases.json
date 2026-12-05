@@ -1,0 +1,11 @@
+{
+  "dataset_name": "local_inference_v1",
+  "description": "固定输入用于比较本地模型推理表现；请勿在实验过程中修改题目。",
+  "cases": [
+    {"id": "knowledge_01", "category": "知识问答", "prompt": "用不超过100字解释什么是光合作用。"},
+    {"id": "reasoning_01", "category": "逻辑推理", "prompt": "一个数加上它的一半等于18，这个数是多少？请给出简短推导。"},
+    {"id": "summarization_01", "category": "文本总结", "prompt": "请用一句话总结：城市绿化可以降低地表温度、吸收二氧化碳、改善空气质量，也能为居民提供休闲空间；但植物选择和维护需要适应当地气候。"},
+    {"id": "instruction_01", "category": "指令遵循", "prompt": "严格按两行回答：第一行写‘优点：’并列出两个学习 Python 的好处；第二行写‘建议：’并给出一个入门建议。"},
+    {"id": "coding_01", "category": "代码生成", "prompt": "用 Python 写一个函数，返回列表中的第二大不同整数；若不存在则返回 None。只给代码，并包含必要的边界处理。"}
+  ]
+}
